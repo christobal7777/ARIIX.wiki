@@ -9,7 +9,7 @@ L'HISTOIRE D'ARIIX
 4. [Les founders vous souhaitent la bienvenue](https://youtu.be/BIdlvbfE4QY)
 
 
-> [Opportunité D'ARIIX](http://www.ariix.com/opportunity/Pure Beauté)
+> [Opportunité D'ARIIX](http://www.ariix.com/opportunity/PureBeauté)
 
 ![Capital ARIIX](https://www.pinterest.fr/pin/847380486108986050/)
 
